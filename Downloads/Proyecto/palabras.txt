@@ -1,0 +1,1004 @@
+Abasia:Imposibilidad de caminar por defecto de coordinación.
+Acalculia:Incapacidad para realizar operaciones matemáticas sencillas.
+Acolia:Ausencia o falta de bilis en el intestino.
+Acrógeno:Que tiene su origen en las extremidades.
+Adipsia:Ausencia de sed.
+Adrenalina:Hormona y neurotransmisor que prepara al cuerpo para la reacción de lucha o huida.
+Aerofagia:Deglución habitual de aire.
+Afasia:Pérdida de la capacidad de producir o comprender el lenguaje.
+Agenesia:Desarrollo defectuoso o ausencia de un órgano o parte del cuerpo.
+Agnosia:Incapacidad para reconocer objetos o personas por un sentido específico.
+Agrafia:Incapacidad adquirida para escribir.
+Aines:Antiinflamatorios no esteroideos.
+Albinismo:Ausencia congénita de melanina en la piel, pelo y ojos.
+Alopecia:Caída o pérdida anormal de cabello.
+Amaurosis:Ceguera, especialmente la que ocurre sin lesión aparente del ojo.
+Ambliopía:"Disminución de la agudeza visual sin lesión orgánica aparente (""ojo vago"")."
+Amenorrea:Ausencia de menstruación.
+Amigdalitis:Inflamación de las amígdalas.
+Anamnesis:Recopilación de datos de la historia clínica proporcionados por el paciente.
+Anastomosis:Conexión quirúrgica o patológica entre dos conductos, vasos o intestinos.
+Anoxia:Ausencia total de suministro de oxígeno a un órgano o tejido.
+Antagonista:Sustancia que bloquea o contrarresta la acción de otra.
+Antipirético:Sustancia o fármaco para bajar la fiebre.
+Anuria:Excreción de menos de 100 ml de orina en 24 horas.
+Aortitis:Inflamación de la aorta.
+Aparato:Conjunto de órganos disímiles que concurren a una función principal.
+Apéndice:Pequeño órgano tubular unido al ciego (intestino grueso).
+Arteriolas:Ramificaciones muy pequeñas de las arterias que conducen a los capilares.
+Artropatía:Término general para cualquier enfermedad de las articulaciones.
+Asfixia:Suspensión o dificultad de la respiración.
+Astigmatismo:Defecto de la curvatura del ojo que impide la convergencia en un solo foco de los rayos de luz.
+Aterosclerosis:Acumulación de placa de grasa en las paredes de las arterias.
+Atresia:Ausencia o cierre anormal de una abertura o conducto corporal.
+Audición:Sentido de la percepción de sonidos.
+Autoinmune:Relativo a la reacción del sistema inmune contra sus propios tejidos.
+Axón:Parte de la neurona que conduce el impulso nervioso.
+Bactericida:Agente que destruye las bacterias.
+Barotrauma:Lesión causada por diferencias de presión entre un espacio lleno de gas y el medio circundante.
+Blefaritis:Inflamación del párpado.
+Bocio:Aumento de tamaño de la glándula tiroides.
+Broncoespasmo:Contracción repentina y estrechamiento de las vías aéreas en los pulmones.
+Calcificación:Acumulación de sales de calcio en los tejidos.
+Cálculo:"Masa sólida, comúnmente llamada ""piedra"", que se forma en órganos huecos (riñón, vesícula)."
+Canalículo:Conducto o canal muy pequeño.
+Capilar:El vaso sanguíneo más pequeño, que conecta arteriolas y vénulas.
+Cardiopatía:Enfermedad del corazón.
+Caries:Destrucción de tejido dental por ácidos producidos por bacterias.
+Cecostomía:Apertura quirúrgica del ciego (parte inicial del intestino grueso) al exterior.
+Célula:Unidad biológica fundamental de todo ser vivo.
+Cervicalgia:Dolor en la región del cuello.
+Cistitis:Inflamación de la vejiga urinaria.
+Citología:Estudio de las células.
+Colectomía:Extirpación quirúrgica de una parte o la totalidad del colon.
+Colostomía:Apertura quirúrgica del colon al exterior a través de la pared abdominal.
+Congénito:Condición presente desde el nacimiento.
+Corea:Movimientos involuntarios, rápidos, bruscos e irregulares.
+Coriza:Inflamación de la mucosa nasal (rinitis aguda).
+Craneotomía:Apertura quirúrgica del cráneo.
+Criptorquidia:Ausencia de uno o ambos testículos en el escroto (testículo no descendido).
+Dactilitis:Inflamación de un dedo de la mano o del pie.
+Déficit:Falta o escasez de algo esencial.
+Dendritas:Ramificaciones de la neurona que reciben impulsos nerviosos.
+Dermatomiositis:Enfermedad inflamatoria que afecta la piel y los músculos.
+Diabetes:Trastorno metabólico caracterizado por niveles elevados de glucosa en sangre.
+Diaforesis:Sudoración excesiva.
+Diafragma:Músculo principal de la respiración que separa la cavidad torácica de la abdominal.
+Diástole:Fase de relajación y llenado de las cavidades del corazón.
+Dilatación:Expansión o ensanchamiento de un órgano o conducto.
+Diplejía:Parálisis que afecta a partes simétricas del cuerpo, como ambas piernas o ambos brazos.
+Discrasia:Alteración o desorden en la composición de la sangre.
+Diverticulitis:Inflamación de un divertículo, especialmente en el colon.
+Dorsalgia:Dolor en la región dorsal o torácica de la espalda.
+Drenaje:Procedimiento para evacuar líquidos o secreciones de una cavidad o herida.
+Ducto:Conducto.
+Duodenitis:Inflamación del duodeno (primera parte del intestino delgado).
+Ecocardiografía:Uso de ultrasonido para visualizar el corazón en movimiento.
+Ectasia:Dilatación o ensanchamiento de un conducto o cavidad.
+Ectropión:Eversión (hacia afuera) del párpado.
+Eferente:Que conduce o transporta lejos de un órgano o estructura.
+Emesis:Vómito.
+Endocarditis:Inflamación del revestimiento interno del corazón (endocardio).
+Endocrino:Perteneciente a las glándulas que secretan hormonas directamente a la sangre.
+Enterocolitis:Inflamación del intestino delgado y el colon.
+Entropión:Inversión (hacia adentro) del borde del párpado.
+Eosinófilo:Tipo de glóbulo blanco involucrado en respuestas alérgicas y contra parásitos.
+Epidemiología:Estudio de la distribución y los determinantes de los estados de salud y enfermedad en las poblaciones.
+Epidermis:La capa más externa de la piel.
+Espectrometria:Técnica de análisis para medir masas moleculares.
+Esplenectomía:Extirpación quirúrgica del bazo.
+Esteatosis:Acumulación anormal de lípidos (grasa) dentro de las células.
+Esternón:Hueso plano y alargado situado en el centro del pecho.
+Estrabismo:"Desalineación de los ojos (""ojos bizcos"")."
+Exantema:Erupción o brote generalizado de la piel.
+Exéresis:Extirpación quirúrgica completa de un tumor o una parte.
+Fascitis:Inflamación de la fascia (tejido conectivo que envuelve músculos y órganos).
+Febricula:Fiebre leve o de poca intensidad.
+Fenotipo:Conjunto de características observables de un individuo, resultado de la interacción entre el genotipo y el ambiente.
+Fibroblastos:Células que sintetizan colágeno y la matriz extracelular.
+Fisiología:Estudio del funcionamiento normal de los seres vivos y sus componentes.
+Flictena:Ampolla o vesícula llena de líquido.
+Fobia:Miedo intenso e irracional a algo específico.
+Folículo:Estructura pequeña con forma de saco, como el folículo piloso.
+Fontanela:Espacio membranoso en el cráneo de los recién nacidos.
+Fotofobia:Intolerancia anormal a la luz.
+Frotis:Extensión de una muestra biológica sobre un portaobjetos para examen microscópico.
+Furunculosis:Afección cutánea caracterizada por la aparición repetida de forúnculos.
+Gangrena:Muerte de tejido corporal debido a la falta de suministro de sangre o infección bacteriana grave.
+Genotipo:Composición genética de un organismo.
+Geriatría:Rama de la medicina que se ocupa de la salud y el cuidado de los ancianos.
+Gingivitis:Inflamación de las encías.
+Glomérulo:Red de capilares dentro de la cápsula de Bowman en el riñón, donde comienza la filtración de la sangre.
+Glotis:Parte de la laringe que incluye las cuerdas vocales.
+Glucogenólisis:Descomposición del glucógeno en glucosa.
+Gonadal:Relativo a las gónadas (testículos u ovarios).
+Halitosis:Mal aliento persistente.
+Helicobacter:Género de bacterias, notablemente H. pylori, causante de úlceras.
+Hematopoyesis:Proceso de formación de células sanguíneas.
+Hemocultivo:Cultivo de una muestra de sangre para detectar la presencia de bacterias.
+Hemoglobina:Proteína en los glóbulos rojos que transporta oxígeno.
+Hemólisis:Destrucción de glóbulos rojos.
+Hepatotoxicidad:Daño o toxicidad en el hígado.
+Herpes:Infección viral que causa ampollas dolorosas.
+Hidratación:Suministro de agua al cuerpo.
+Hidronefrosis:Hinchazón de un riñón debido a una acumulación de orina.
+Hiperalgesia:Sensibilidad incrementada al dolor.
+Hipercapnia:Aumento del dióxido de carbono en la sangre.
+Hipertrofia:Aumento del tamaño de un órgano o tejido por aumento del tamaño de las células.
+Hipocondrio:Región superior lateral del abdomen (izquierdo y derecho).
+Hiponatremia:Nivel anormalmente bajo de sodio en la sangre.
+Hipoxia:Deficiencia en el suministro de oxígeno a un tejido.
+Iatrogenia:Cualquier condición causada por un médico o tratamiento médico.
+Ileostomía:Creación de una abertura quirúrgica desde el íleon (intestino delgado) a la pared abdominal.
+Inmunidad:Capacidad del organismo para resistir una infección o enfermedad.
+Inóculo:Material infeccioso que se introduce en un organismo o medio de cultivo.
+Inotropismo:Relacionado con la fuerza de contracción del músculo cardíaco.
+Insulina:Hormona producida por el páncreas que regula el nivel de glucosa en sangre.
+Intramuscular:Dentro del músculo (vía de administración).
+Intratecal:Dentro del espacio que rodea la médula espinal.
+Intubación:Inserción de un tubo en un conducto corporal, generalmente la tráquea para asistir la respiración.
+Iris:Membrana coloreada del ojo que regula el tamaño de la pupila.
+Lactato:Subproducto del metabolismo anaeróbico, un indicador de hipoxia tisular.
+Laringoscopia:Examen visual de la laringe.
+Lateral:Relativo al lado; alejado de la línea media.
+Leucemia:Cáncer de la sangre o de la médula ósea.
+Ligamento:Banda de tejido fibroso que conecta huesos entre sí.
+Lipoproteína:Complejo de lípidos y proteínas que transporta grasas en la sangre.
+Lisis:Destrucción o disolución de células.
+Lumbago:Dolor en la parte baja de la espalda (sinónimo de lumbalgia).
+Macrófago:Tipo de glóbulo blanco grande que engulle y digiere desechos, células y patógenos.
+Mácula:Pequeña mancha o área de la piel que difiere en color de la piel circundante.
+Malaria:Enfermedad infecciosa transmitida por mosquitos, causada por parásitos.
+Masa:Acumulación anormal de tejido o sustancia.
+Mastectomía:Extirpación quirúrgica de la mama.
+Meconio:Primera deposición de un recién nacido.
+Melanoma:Tipo de cáncer de piel maligno.
+Membrana:Capa delgada de tejido que recubre una cavidad, separa estructuras o envuelve un órgano.
+Meningitis:Inflamación de las membranas que rodean el cerebro y la médula espinal.
+Menopausia:Cese permanente de la menstruación.
+Micosis:Enfermedad causada por un hongo.
+Mioma:Tumor benigno del músculo (frecuente en el útero).
+Mitocondria:Orgánulo celular que genera la mayor parte de la energía (ATP).
+Monoarticular:Que afecta a una sola articulación.
+Morbimortalidad:Tasa de enfermedad y muerte en una población.
+Morfología:Estudio de la forma y estructura de los organismos y sus partes.
+Multifocal:Que se origina en varios sitios distintos.
+Murmurar:Sonido anormal detectado por auscultación, a menudo del corazón o vasos sanguíneos.
+Mutación:Cambio permanente en la secuencia de ADN de un organismo.
+Narcosis:Estado de estupor, inconsciencia o insensibilidad inducido por fármacos.
+Nasal:Relativo a la nariz.
+Natalidad:Tasa de nacimientos en una población.
+Nefrectomía:Extirpación quirúrgica de un riñón.
+Neumococo:Bacteria común causante de neumonía y meningitis.
+Neumología:Rama de la medicina que estudia los pulmones y el sistema respiratorio.
+Neurotransmisor:Sustancia química liberada por las neuronas para enviar señales a otras células.
+Nicturia:Necesidad de levantarse a orinar frecuentemente durante la noche.
+Nódulo:Pequeña protuberancia o masa sólida.
+Nutrición:Proceso por el cual los organismos ingieren y utilizan alimentos.
+Oftalmología:Especialidad médica que se ocupa de los ojos y la visión.
+Oligofrenia:Término antiguo para referirse a la discapacidad intelectual.
+Oligomenorrea:Menstruación infrecuente.
+Oncogén:Gen que puede causar cáncer.
+Ondulación:Movimiento en forma de onda, como en el pulso.
+Ooforitis:Inflamación de un ovario.
+Ortopnea:Disnea (dificultad para respirar) que ocurre al estar acostado y mejora al sentarse.
+Osteoblasto:Célula que forma tejido óseo.
+Osteoclasto:Célula que resorbe (destruye) tejido óseo.
+Osteoporosis:Enfermedad que debilita los huesos, aumentando el riesgo de fracturas.
+Ovario:Gónada femenina que produce óvulos y hormonas.
+Oxímetro:Dispositivo que mide la saturación de oxígeno en la sangre.
+Pancreatitis:Inflamación del páncreas.
+Páncreas:Órgano que produce enzimas digestivas e insulina.
+Papila:Pequeña proyección o elevación, como las papilas gustativas.
+Paracentesis:Punción quirúrgica de una cavidad para extraer líquido, especialmente en el abdomen.
+Parásito:Organismo que vive a expensas de otro, causándole daño.
+Parenquima:Tejido funcional esencial de un órgano, en contraste con el tejido de soporte (estroma).
+Parto:Proceso de dar a luz.
+Patógeno:Agente causante de enfermedad (bacteria, virus, hongo).
+Pediculosis:Infestación por piojos.
+Perforación:Abertura o agujero que atraviesa una pared o membrana.
+Peritonitis:Inflamación del peritoneo (revestimiento de la cavidad abdominal).
+Término:Significado
+Petequia:Pequeña mancha redonda de sangre debajo de la piel (no desaparece al presionar).
+Pielonefritis:Infección e inflamación de los riñones y la pelvis renal.
+Piógeno:Que produce pus.
+Placenta:Órgano que conecta al feto en desarrollo con la pared uterina.
+Plasma:Componente líquido de la sangre en el que están suspendidas las células sanguíneas.
+Plexo:Red de nervios, vasos sanguíneos o linfáticos.
+Pneumonía:Infección que inflama los sacos aéreos de uno o ambos pulmones.
+Podología:Estudio y tratamiento de las enfermedades y trastornos de los pies.
+Polifagia:Hambre excesiva o aumento anormal del apetito.
+Polimialgia:Dolor en muchos músculos.
+Portador:Persona u organismo que alberga un patógeno sin manifestar síntomas, pero capaz de transmitirlo.
+Prevalencia:Proporción de individuos en una población con una enfermedad en un momento dado.
+Proctitis:Inflamación del recto.
+Prodromo:Síntoma temprano que indica el inicio de una enfermedad.
+Pronación:Movimiento de rotación del antebrazo que gira la palma de la mano hacia abajo.
+Prostatitis:Inflamación de la glándula prostática.
+Prótesis:Dispositivo artificial que reemplaza una parte del cuerpo perdida.
+Psicosis:Trastorno mental grave que implica pérdida de contacto con la realidad (delirios, alucinaciones).
+Pulmón:Órgano principal de la respiración.
+Púrpura:Erupción de manchas de color púrpura debido a la hemorragia debajo de la piel.
+Pus:Líquido espeso, generalmente amarillento, resultante de una infección.
+Quiste:Saco cerrado, con una membrana definida, que contiene líquido, aire o material semisólido.
+Raquis:Columna vertebral.
+Reacción:Respuesta del organismo a un estímulo o sustancia.
+Rectocele:Protrusión del recto en la vagina.
+Recuperación:Retorno al estado de salud anterior a la enfermedad.
+Recurrencia:Reaparición de una enfermedad tras un período de remisión.
+Reflejo:Respuesta involuntaria e inconsciente a un estímulo.
+Regresión:Retorno a un estado anterior o menos avanzado de la enfermedad.
+Remisión:Disminución o desaparición de los signos y síntomas de una enfermedad.
+Renal:Perteneciente o relativo al riñón.
+Respiración:Intercambio de gases entre un organismo y el medio ambiente.
+Rinitis:Inflamación de la mucosa nasal.
+Sarcoidosis:Enfermedad inflamatoria que causa crecimientos anormales (granulomas) en cualquier parte del cuerpo.
+Sedentarismo:Estilo de vida con poca o ninguna actividad física.
+Serología:Estudio del suero sanguíneo, especialmente en relación con la respuesta inmune.
+Shock:Condición potencialmente mortal donde el cuerpo no recibe suficiente flujo sanguíneo.
+Sialorrea:Salivación excesiva.
+Signo:Evidencia objetiva de una enfermedad (observable por el examinador).
+Simpático:"Parte del sistema nervioso autónomo involucrado en la respuesta de ""lucha o huida""."
+Sinapsis:Punto de comunicación entre dos neuronas.
+Síntoma:Manifestación subjetiva de una enfermedad (percibida por el paciente).
+Sistémico:Que afecta a todo el cuerpo o a múltiples órganos.
+Sístole:Fase de contracción y expulsión de sangre de las cavidades del corazón.
+Sondaje:Introducción de un tubo (sonda) en un conducto o cavidad corporal.
+Soplo:Sonido cardíaco anormal detectado por auscultación.
+Subcutáneo:Debajo de la piel.
+Supinación:Movimiento de rotación del antebrazo que gira la palma de la mano hacia arriba.
+Supositorio:Forma farmacéutica sólida para ser introducida en el recto.
+Sutura:Cierre quirúrgico de una herida o línea de unión entre huesos (ej. del cráneo).
+Tabes:Emaciación o atrofia progresiva.
+Tac:Tomografía Axial Computarizada (técnica de imagen).
+Telangiectasia:Dilatación de pequeños vasos sanguíneos cerca de la superficie de la piel.
+Tenosinovitis:Inflamación de la vaina que rodea un tendón.
+Teratoma:Tumor compuesto por varios tipos de tejidos (hueso, pelo, músculo) derivados de células germinales.
+Tétanos:Enfermedad infecciosa grave causada por una toxina bacteriana que afecta el sistema nervioso.
+Tétano:Contracción muscular mantenida, no patológica.
+Termografía:Técnica para obtener una imagen de calor (temperatura) de la superficie del cuerpo.
+Timo:Glándula del sistema inmune ubicada en el tórax.
+Tiroides:Glándula endocrina en el cuello que produce hormonas que regulan el metabolismo.
+Torsión:Giro o retorcimiento de un órgano o estructura sobre su eje (ej. torsión testicular).
+Toxicología:Estudio de los venenos, las toxinas y sus efectos.
+Transfusión:Administración intravenosa de sangre o hemoderivados.
+Trasplante:Transferencia de un órgano o tejido de un cuerpo a otro.
+Tremor:Temblor, movimiento rítmico e involuntario.
+Triada:Conjunto de tres síntomas o signos que son característicos de una enfermedad.
+Trismo:Espasmo tónico de los músculos de la masticación (dificultad para abrir la boca).
+Ulcera:Lesión abierta de la piel o membrana mucosa con pérdida de tejido.
+Ureteroscopia:Examen del uréter y el riñón con un endoscopio (uréteroscopio).
+Urticaria:Erupción cutánea de ronchas (habones) muy pruriginosas, a menudo por alergia.
+Vagotomía:Seccionamiento quirúrgico del nervio vago, a veces para reducir la producción de ácido estomacal.
+Válvula:Estructura que permite el flujo de sangre o líquido en una sola dirección.
+Vasoconstricción:Estrechamiento de los vasos sanguíneos.
+Vasodilatación:Expansión de los vasos sanguíneos.
+Vector:Organismo que transmite un patógeno (ej. mosquito).
+Vejez:Período final de la vida, caracterizado por el deterioro físico y mental.
+Venopunción:Punción de una vena, generalmente para extraer sangre.
+Vesícula:Pequeña ampolla o saco membranoso, como la vesícula biliar.
+Viable:Capaz de vivir o tener éxito.
+Virología:Estudio de los virus.
+Visceral:Perteneciente a las vísceras (órganos internos).
+Vitamina:Nutriente esencial orgánico necesario en pequeñas cantidades para el metabolismo.
+Volumen:Cantidad de espacio ocupado por una sustancia o estructura.
+Vulvitis:Inflamación de la vulva.
+Walleriana:Relativo a la degeneración de un axón después de ser separado del cuerpo de la neurona (Degeneración Walleriana).
+Xenoinjerto:Injerto de tejido tomado de una especie diferente.
+Xeroderma:Sequedad extrema de la piel.
+Yeyuno:Segunda porción del intestino delgado.
+Zoonosis:Enfermedad que puede transmitirse de animales a humanos.
+Zumbido:Percepción de un sonido que no proviene de una fuente externa (Tinnitus).
+Abarognosia:Pérdida de la capacidad de percibir el peso.
+Adicción:Dependencia física y/o psicológica de una sustancia o actividad.
+Adenomiosis:Presencia de tejido endometrial dentro de la pared muscular del útero.
+Adherencia:Banda fibrosa que se forma entre tejidos u órganos después de una inflamación o cirugía.
+Adiposo:Relativo a la grasa.
+Aferente:Que conduce o transporta hacia un órgano o centro nervioso.
+Alérgeno:Sustancia que provoca una reacción alérgica.
+Amastia:Ausencia congénita de glándulas mamarias.
+Anisocoria:Desigualdad en el tamaño de las pupilas.
+Anquilosis:Pérdida o limitación de la movilidad de una articulación.
+Antiemético:Fármaco para prevenir o tratar el vómito.
+Aplasia medular:Insuficiencia de la médula ósea para producir células sanguíneas.
+Apraxia:Incapacidad para realizar movimientos coordinados, aunque no hay parálisis ni paresia.
+Artralgia:Dolor articular.
+Aspermatismo:Ausencia de semen o eyaculación.
+Astigmatismo:Defecto de la curvatura del ojo que impide la convergencia en un solo foco de los rayos de luz.
+Auscultación:Exploración mediante la escucha de ruidos corporales.
+Autolisis:Destrucción de células o tejidos por sus propias enzimas.
+Balanitis:Inflamación del glande.
+Bifurcación:División en dos ramas.
+Biocenosis:Comunidad de organismos que viven en un ecosistema.
+Blefaroplastia:Cirugía plástica de los párpados.
+Blenorragia:Sinónimo de Gonorrea (enfermedad de transmisión sexual).
+Bradifrenia:Lentitud en el pensamiento.
+Bucal:Relativo a la boca.
+Bulimia:Trastorno alimentario caracterizado por atracones y métodos compensatorios inapropiados.
+Calcemia:Concentración de calcio en la sangre.
+Calcinosis:Depósito anormal de sales de calcio en los tejidos blandos.
+Caloría:Unidad de energía en los alimentos.
+Cáncer:Término general para enfermedades malignas caracterizadas por el crecimiento descontrolado de células.
+Cardiomiopatía:Enfermedad del músculo cardíaco.
+Catarro:Inflamación de una membrana mucosa, especialmente la nasal o faríngea.
+Cavidad:Espacio hueco dentro del cuerpo.
+Celiaco:Perteneciente o relativo al abdomen.
+Cerumen:Cera del oído.
+Cianótico:Que presenta cianosis (coloración azulada).
+Cicloplejía:Parálisis del músculo ciliar del ojo.
+Cistoscopia:Examen visual de la vejiga urinaria.
+Climaterio:Período de transición de la mujer antes y después de la menopausia.
+Colectasia:Dilatación del colon.
+Colinesterasa:Enzima que degrada la acetilcolina.
+Condromalacia:Ablandamiento del cartílago, especialmente el de la rótula.
+Conoide:Que tiene forma de cono.
+Coriorretinitis:Inflamación de la coroides y la retina.
+Corpusculo:Pequeña masa o cuerpo.
+Costalgia:Dolor en las costillas o en la región costal.
+Criptogenético:De origen desconocido.
+Cuadriplejía:Parálisis de las cuatro extremidades.
+Curación:Recuperación de la salud o cierre de una herida.
+Cutáneo:Relativo a la piel.
+Decúbito:Posición acostada (supino, prono, lateral).
+Defecación:Acto de expulsar las heces.
+Deglución:Acto de tragar.
+Dermatosis:Término general para cualquier enfermedad de la piel.
+Descalcificación:Pérdida de sales de calcio de los huesos o tejidos.
+Desbridamiento:Eliminación de tejido muerto o contaminado de una herida.
+Descompensación:Fallo de un órgano o sistema en compensar un defecto (ej. insuficiencia cardíaca).
+Desinfección:Proceso de eliminar microorganismos patógenos.
+Diafisiario:Relativo a la diáfisis (cuerpo de un hueso largo).
+Diástasis:Separación anormal de partes que suelen estar unidas (ej. músculos rectos del abdomen).
+Disgeusia:Alteración del sentido del gusto.
+Dismetría:Incapacidad para medir la distancia de un movimiento con precisión.
+Dispareunia:Dolor durante las relaciones sexuales.
+Dispepsia:Indigestión o dolor en la parte superior del abdomen.
+Displasia:Crecimiento o desarrollo anormal de células o tejidos.
+Distensión:Hinchazón o alargamiento de una parte del cuerpo.
+Distocia:Parto difícil o laborioso.
+Diurético:Fármaco que aumenta la producción de orina.
+Dopamina:Neurotransmisor involucrado en el placer, la recompensa y el movimiento.
+Ductal:Relativo a un conducto.
+Duodeno:Primera porción del intestino delgado.
+Eccema:Dermatitis atópica, inflamación crónica de la piel.
+Eclampsia:Condición grave en el embarazo con convulsiones.
+Ectoparásito:Parásito que vive en la superficie del huésped (ej. piojos).
+Efervescencia:Desprendimiento de burbujas de un líquido (ej. un comprimido en agua).
+Electrodo:Conductor que se utiliza para aplicar o registrar electricidad en el cuerpo.
+Emaciación:Adelgazamiento extremo, especialmente por enfermedad.
+Embolismo:Obstrucción de un vaso por un émbolo (coágulo o materia viajera).
+Endoscopio:Instrumento óptico tubular para examinar el interior de una cavidad.
+Enteroscopia:Examen endoscópico del intestino delgado.
+Epicardio:Capa más externa de la pared del corazón.
+Epidural:Situado sobre la duramadre (membrana que recubre la médula espinal).
+Epiglotis:Cartílago que cubre la entrada de la laringe al tragar.
+Epífora:Lagrimeo excesivo.
+Epiplón:Pliegue de peritoneo que conecta órganos abdominales.
+Eritrocito:Sinónimo de glóbulo rojo.
+Escafoides:Hueso del carpo y del tarso.
+Esclera:La parte blanca del ojo.
+Escopolamina:Fármaco anticolinérgico usado para el mareo.
+Escroto:Saco de piel que contiene los testículos.
+Esfacelo:Tejido necrótico y desprendido de una úlcera o herida.
+Espasmo:Contracción muscular repentina e involuntaria.
+Espermatozoide:Célula sexual masculina.
+Espirometría:Medición de la capacidad y volumen pulmonar.
+Esputo:Flema o material expectorado de las vías respiratorias.
+Estafilococo:Género de bacterias esféricas (cocos) que crecen en racimos.
+Estasis:Estancamiento o detención del flujo de sangre o líquido.
+Estenosis:Estrechamiento anormal de un conducto o vaso.
+Esterilización:Proceso que elimina o mata todas las formas de vida microbiana.
+Estómago:Órgano principal de la digestión.
+Estomatología:Rama de la medicina que estudia la boca y sus enfermedades.
+Estrógeno:Hormona sexual femenina.
+Evisceración:Salida de vísceras fuera de una cavidad corporal.
+Excipiente:Sustancia inactiva en un medicamento, utilizada como vehículo.
+Exostosis:Crecimiento óseo benigno que se proyecta desde la superficie de un hueso.
+Expectoración:Expulsión de flemas o mucosidad de los pulmones y la garganta.
+Extravasación:Escape de líquido (sangre, medicamento) desde un vaso al tejido circundante.
+Exudativo:Relativo a un proceso que produce exudado (líquido inflamatorio).
+Fagotismo:Tendencia a comer compulsivamente.
+Faringoamigdalitis:Inflamación de la faringe y las amígdalas.
+Término:Significado
+Fase:Etapa o período en el curso de una enfermedad o proceso.
+Febrífugo:Que sirve para reducir la fiebre (sinónimo de antipirético).
+Ferropenia:Deficiencia de hierro en el organismo.
+Fiebre:Aumento de la temperatura corporal.
+Filiforme:De forma de hilo o filamento.
+Fisura:Grieta o hendidura, especialmente en la piel o la mucosa.
+Flácido:Blando, débil o sin tono muscular.
+Flebectomía:Extirpación quirúrgica de una vena.
+Flegmón:Inflamación purulenta difusa en el tejido conectivo.
+Fóvea:Pequeña depresión o fosa, como la fóvea central del ojo.
+Fractura:Rotura de un hueso.
+Frecuencia:Número de veces que ocurre un evento en un período de tiempo (ej. pulso).
+Función:Actividad propia de un órgano o sistema.
+Fungicida:Agente que destruye los hongos.
+Galactosa:Azúcar simple encontrado en la leche.
+Ganglión:Quiste sinovial, tumoración quística cerca de una articulación o tendón.
+Gastroenteritis:Inflamación del estómago y el intestino delgado.
+Gen:Unidad de la herencia que codifica una característica.
+Génesis:Origen o formación.
+Geriátrico:Relativo a los ancianos.
+Glándula:Órgano que secreta una sustancia.
+Glaucoma:Enfermedad del ojo que daña el nervio óptico.
+Glucagón:Hormona que aumenta los niveles de glucosa en sangre.
+Glucólisis:Descomposición de la glucosa para obtener energía.
+Gnatología:Estudio de la masticación y el sistema estomatognático.
+Gónada:Glándula sexual (testículo u ovario).
+Granuloma:Masa o nódulo de células inmunes que se forma en respuesta a la inflamación o infección.
+Grasa:Lípidos; nutriente principal.
+Gravidez:Sinónimo de embarazo.
+Hábito:Tendencia o práctica regular.
+Halógeno:Perteneciente a la familia de elementos químicos (ej. yodo, bromo).
+Haploide:Que tiene una sola copia de cada cromosoma (ej. gametos).
+Helmintiasis:Enfermedad causada por gusanos parásitos (helmintos).
+Hemartrosis:Sangrado dentro de una articulación.
+Hemofilia:Trastorno hereditario de la coagulación de la sangre.
+Hemorragia:Sangrado abundante.
+Hemostasia:Proceso para detener el sangrado.
+Hepa:"Prefijo que significa ""hígado""."
+Hepatocito:Célula del hígado.
+Hepatomegalia:Agrandamiento del hígado.
+Herencia:Transmisión de rasgos genéticos.
+Hidrocele:Acumulación de líquido alrededor de un testículo.
+Hidrólisis:Descomposición de una molécula por reacción con agua.
+Hiperemia:Aumento del flujo sanguíneo a una parte del cuerpo.
+Hiperpnea:Respiración profunda y rápida.
+Hipófisis:Glándula pituitaria, la glándula maestra del sistema endocrino.
+Hipoplasia:Desarrollo incompleto o subdesarrollo de un órgano o tejido.
+Hirsutismo:Crecimiento excesivo de vello en mujeres en patrones masculinos.
+Histamina:Compuesto liberado durante las reacciones alérgicas.
+Histología:Estudio microscópico de los tejidos.
+Homeostasis:Capacidad del cuerpo para mantener un ambiente interno estable.
+Hormona:Sustancia química que actúa como mensajero en el cuerpo.
+Hueso:Tejido conectivo rígido que forma el esqueleto.
+Húmero:Hueso largo del brazo.
+Ictiología:Estudio de los peces (no directamente médico, pero se usa en parasitología).
+Idiopático:De causa desconocida.
+IgE:Inmunoglobulina E, anticuerpo involucrado en la alergia.
+Íleon:Tercera y última parte del intestino delgado.
+Índice:Medida o número que sirve como indicador (ej. Índice de Masa Corporal).
+Inducción:Proceso de iniciar o provocar algo (ej. el parto).
+Inervación:Suministro de nervios a un órgano o parte del cuerpo.
+Infección:Invasión de un organismo por microorganismos patógenos.
+Infiltración:Acumulación de una sustancia anormal en un tejido.
+Inmunoglobulina:Anticuerpo.
+Inmunoterapia:Tratamiento que utiliza el sistema inmunológico para combatir enfermedades.
+Insuficiencia:Incapacidad de un órgano para realizar su función (ej. renal, cardíaca).
+Intracelular:Dentro de la célula.
+Intravenoso:Dentro de una vena (vía de administración).
+Isotónico:Solución con la misma presión osmótica que el suero sanguíneo.
+Jeringa:Instrumento para inyectar o extraer líquidos.
+Laceración:Herida abierta e irregular.
+Laparotomía:Incisión quirúrgica en la pared abdominal.
+Laringitis:Inflamación de la laringe.
+Latencia:Período de tiempo entre la exposición y la manifestación de síntomas.
+Leucocitosis:Aumento del número de glóbulos blancos.
+Linfático:Relativo al sistema que drena la linfa.
+Linfa:Líquido transparente que contiene glóbulos blancos y circula por los vasos linfáticos.
+Lipólisis:Descomposición de grasas.
+Líquido:Estado de la materia; fluido (ej. líquido cefalorraquídeo).
+Lóbulo:División natural o quirúrgica de un órgano (ej. pulmón, cerebro).
+Locomotor:Relativo al movimiento o la locomoción.
+Lumboscopia:Examen o cirugía de la región lumbar.
+Lupus:Enfermedad autoinmune crónica que afecta a múltiples órganos.
+Macroscópico:Visible a simple vista.
+Malabsorción:Dificultad para absorber nutrientes en el intestino.
+Malignidad:Condición de ser canceroso o potencialmente mortal.
+Maloclusión:Alineación incorrecta de los dientes superiores e inferiores.
+Manía:Estado de ánimo de euforia, hiperactividad y pensamiento acelerado.
+Manometría:Medición de la presión dentro de un órgano o cavidad.
+Masaje:Manipulación de tejidos blandos para promover la relajación y el bienestar.
+Masticación:Acto de masticar.
+Medicina:Ciencia y práctica del diagnóstico, tratamiento y prevención de enfermedades.
+Médula:Sustancia blanda en la cavidad de los huesos (ósea) o la parte central de un órgano (ej. suprarrenal).
+Megacolon:Dilatación masiva y anormal del colon.
+Menarca:Primera menstruación.
+Meninges:Membranas que cubren y protegen el cerebro y la médula espinal.
+Mesenterio:Pliegue de peritoneo que fija el intestino a la pared abdominal.
+Metabolismo:Conjunto de reacciones químicas que mantienen la vida.
+Micción:Acto de orinar.
+Microbiología:Estudio de los microorganismos.
+Microcefalia:Tamaño de la cabeza anormalmente pequeño.
+Miosis:Contracción de la pupila.
+Mononucleosis:Infección viral común (Enfermedad del Beso).
+Monosacárido:Azúcar simple (ej. glucosa).
+Mortalidad:Tasa de muerte en una población.
+Motilidad:Capacidad de moverse o moverse espontáneamente.
+Mucolitico:Fármaco que disuelve la mucosidad.
+Músculo:Tejido que permite el movimiento.
+Midriasis:Dilatación de la pupila.
+Miología:Estudio de los músculos.
+Neumocito:Célula del pulmón.
+Neumotórax:Acumulación de aire en el espacio pleural.
+Neural:Relativo a un nervio o al sistema nervioso.
+Neurología:Especialidad médica que estudia el sistema nervioso.
+Neurona:Célula fundamental del sistema nervioso.
+Nevo:Lunar, marca de nacimiento o crecimiento cutáneo.
+Nosocomial:Adquirido en un hospital (ej. infección nosocomial).
+Nucleótido:Unidad básica de los ácidos nucleicos (ADN y ARN).
+Nutriente:Sustancia que el cuerpo necesita para funcionar.
+Obstrucción:Bloqueo o impedimento del paso.
+Oclusión:Cierre u obstrucción de un vaso o conducto.
+Oído:Órgano de la audición y el equilibrio.
+Oliguria:Producción reducida de orina.
+Oncología:Especialidad médica que estudia el cáncer.
+Ondoscopia:Examen de estructuras mediante ondas.
+Ooferectomía:Extirpación quirúrgica de uno o ambos ovarios.
+Operación:Intervención quirúrgica.
+Opiáceo:Sustancia derivada del opio (ej. morfina), utilizada como analgésico.
+Órgano:Agrupación de tejidos que realizan una función específica.
+Ortopedia:Especialidad que trata las deformidades y enfermedades del sistema musculoesquelético.
+Osmosis:Movimiento de agua a través de una membrana semipermeable.
+Osteomalacia:Ablandamiento de los huesos debido a la falta de mineralización.
+Osteomielitis:Infección ósea.
+Osteosíntesis:Reducción quirúrgica de una fractura con fijación (placas, clavos).
+Ovariectomía:Sinónimo de Ooferectomía.
+Oxigenación:Proceso de suministrar oxígeno a la sangre.
+Palidez:Disminución del color de la piel, a menudo por anemia o shock.
+Paliativo:Cuidado que alivia síntomas sin curar la enfermedad.
+Palpitación:Percepción subjetiva de latidos cardíacos rápidos, fuertes o irregulares.
+Páncreas:Órgano que produce insulina y enzimas digestivas.
+Pandemia:Epidemia que se extiende por múltiples países o continentes.
+Paraclinico:Relativo a exámenes de laboratorio o imágenes (complementarios al clínico).
+Parálisis:Pérdida de la función muscular o de la sensibilidad.
+Paraplejía:Parálisis de la parte inferior del cuerpo.
+Parasimpático:Parte del sistema nervioso autónomo (descanso y digestión).
+Parénquima:Tejido funcional de un órgano.
+Paroniquia:Inflamación del pliegue de la uña.
+Parto:Proceso de nacimiento.
+Patrón:Modelo o característica repetitiva.
+Pectoral:Relativo al pecho.
+Pediatría:Especialidad médica de los niños.
+Penetración:Entrada en una cavidad o estructura.
+Pericarditis:Inflamación del pericardio.
+Perinatal:Perteneciente al período alrededor del nacimiento.
+Peristalsis:Ondas de contracciones musculares que mueven el contenido a través del tracto digestivo.
+Permeabilidad:Capacidad de una membrana o barrera para ser atravesada.
+Petrositis:Inflamación del peñasco del hueso temporal.
+pH:Medida de la acidez o alcalinidad de una solución.
+Pielografía:Radiografía de la pelvis renal y el uréter.
+Pigmentación:Coloración debida a pigmentos (ej. melanina).
+Pinza:Instrumento quirúrgico para agarrar o sujetar tejidos.
+Placebo:Sustancia inactiva usada como control en estudios o administrada al paciente con fines psicológicos.
+Placode:Engrosamiento de la epidermis que forma estructuras sensoriales en el embrión.
+Plaqueta:Célula sanguínea que ayuda a la coagulación (trombocito).
+Pletismografía:Medición de los cambios de volumen de un órgano o parte del cuerpo.
+Pleuritis:Inflamación de la pleura (membrana que recubre los pulmones).
+Plexitis:Inflamación de un plexo nervioso.
+Polialgia:Dolor en muchos puntos.
+Polidipsia:Sed excesiva.
+Polimorfonuclear:Glóbulo blanco cuyo núcleo tiene formas variadas (ej. neutrófilo).
+Pólipo:Tumoración benigna que crece desde la superficie de una membrana mucosa.
+Ponderal:Relativo al peso.
+Posología:Estudio de la dosis de medicamentos.
+Postoperatorio:Periodo inmediatamente posterior a una cirugía.
+Potencia:Fuerza o actividad de un fármaco.
+Prematuro:Nacido antes de las 37 semanas de gestación.
+Presbicia:Dificultad para enfocar objetos cercanos relacionada con la edad.
+Presión:Fuerza ejercida por unidad de área.
+Prevención:Medidas tomadas para evitar la aparición de una enfermedad.
+Primigesta:Mujer que está embarazada por primera vez.
+Progesterona:Hormona sexual femenina, importante en el ciclo menstrual y el embarazo.
+Proptosis:Desplazamiento anormal hacia adelante de un órgano (ej. ojo).
+Prostaglandina:Lípido con funciones similares a hormonas, involucrado en la inflamación.
+Prostatismo:Síntomas urinarios causados por el agrandamiento de la próstata.
+Prótesis:Dispositivo para reemplazar una parte del cuerpo faltante.
+Proximal:Más cercano al centro del cuerpo o al punto de origen.
+Psicógeno:Que tiene un origen mental o emocional.
+Psiquiatría:Especialidad médica que trata los trastornos mentales.
+Pterigión:Crecimiento de tejido conjuntival sobre la córnea.
+Pubertad:Etapa de desarrollo sexual.
+Pulmonar:Relativo a los pulmones.
+Pupila:Abertura central del iris del ojo.
+Pustula:Elevación pequeña y circunscrita de la piel, que contiene pus.
+Quelación:Proceso químico para eliminar metales pesados del cuerpo.
+Queloides:Cicatriz hipertrófica y gruesa que crece más allá de los límites de la herida original.
+Quiste:Saco cerrado que contiene material líquido o semisólido.
+Radiculopatía:Enfermedad de la raíz de un nervio espinal, que causa dolor o debilidad.
+Radio:Hueso del antebrazo; también, tipo de radiación o examen de rayos X.
+Radiografía:Imagen obtenida mediante rayos X.
+Receptor:Molécula en la superficie o interior de una célula que se une a una sustancia específica (hormona, fármaco).
+Término:Significado
+Recesión:Retroceso (ej. de la encía).
+Rectal:Relativo al recto.
+Regulación:Control de un proceso o función corporal.
+Rehabilitación:Restauración de la función después de una lesión o enfermedad.
+Relajante:Fármaco o método que reduce la tensión o el espasmo muscular.
+Remodelación:Proceso de cambio en la forma o estructura de un tejido (ej. óseo).
+Reproducción:Proceso biológico de creación de nuevos organismos.
+Resonancia:Técnica de imagen (Resonancia Magnética).
+Retracción:Acortamiento o encogimiento anormal de un tejido.
+Reumatología:Especialidad que trata las enfermedades articulares, musculares y autoinmunes.
+Rizotomía:Seccionamiento quirúrgico de una raíz nerviosa para aliviar el dolor.
+Ronquera:Cambio en la voz (disfonía).
+Sacro:Hueso grande y triangular en la base de la columna vertebral.
+Salpingitis:Inflamación de las trompas de Falopio.
+Sangre:Tejido líquido que circula por el cuerpo.
+Sarampión:Enfermedad viral contagiosa (rubeola).
+Sebáceo:Relativo a la glándula que secreta sebo.
+Segmento:Una porción definida de un órgano o estructura.
+Senescencia:Proceso de envejecimiento biológico.
+Sensibilidad:Capacidad de percibir estímulos.
+Septum:Tabique o pared que divide una cavidad o estructura.
+Seroso:Relativo o que produce suero (líquido claro, acuoso).
+Sexualidad:Conjunto de condiciones que caracterizan el sexo de un ser vivo.
+Sibilancia:Sonido respiratorio agudo, silbante, típico del asma.
+Sialolitiasis:Formación de cálculos en las glándulas salivales.
+SIDA:Síndrome de Inmunodeficiencia Adquirida.
+Sinovial:Relativo a la membrana y el líquido que lubrican las articulaciones.
+Sinusitis:Inflamación de los senos paranasales.
+Somático:Relativo al cuerpo (no visceral o mental).
+Soplo:Ruido anormal detectado al auscultar el corazón o vasos.
+Sordera:Pérdida de la audición.
+Sublingual:Debajo de la lengua (vía de administración).
+Sustancia:Material con propiedades químicas y físicas definidas.
+Sutura:Material utilizado para unir tejidos; o articulación inmóvil (ej. del cráneo).
+Tabique:Sinónimo de septum.
+Talipes:Pie zambo o deformidad congénita del pie.
+Tampón:Sustancia o sistema que resiste cambios en el pH.
+Taxia:Orden o coordinación.
+Tejido:Conjunto de células con funciones y estructuras similares.
+Terapia:Tratamiento médico.
+Terminación:El final o el punto final de una estructura (ej. nerviosa).
+Testículo:Gónada masculina.
+Tetralogía:Conjunto de cuatro síntomas o defectos que coexisten (ej. de Fallot).
+Tromboflebitis:Inflamación de una vena asociada a la formación de un trombo.
+Trombosis:Formación de un coágulo (trombo) en un vaso sanguíneo.
+Trombo:Coágulo de sangre.
+Tubérculo:Pequeña protuberancia redondeada.
+Tuberculosis:Enfermedad infecciosa causada por Mycobacterium tuberculosis.
+Tubo:Conducto o canal.
+Tumor:Masa anormal de tejido (neoplasia).
+Úlcera:Lesión abierta con pérdida de tejido.
+Ulna:Hueso del antebrazo (cúbito).
+Unilateral:Que afecta a un solo lado.
+Urea:Producto de desecho nitrogenado, excretado por la orina.
+Ureter:Conducto que transporta la orina del riñón a la vejiga.
+Uretra:Conducto que transporta la orina desde la vejiga al exterior.
+Urología:Especialidad médica que trata las vías urinarias y el sistema reproductor masculino.
+Vacuna:Preparación biológica para inducir inmunidad.
+Vagina:Conducto muscular que se extiende desde el útero hasta el exterior.
+Varicocele:Dilatación de las venas del cordón espermático.
+Vasectomía:Corte y sellado quirúrgico de los conductos deferentes para la anticoncepción masculina.
+Vegetación:Crecimiento anormal, a menudo de válvulas cardíacas.
+Velo:Estructura membranosa o colgante (ej. del paladar).
+Venoso:Relativo a las venas.
+Ventilación:Proceso de mover aire dentro y fuera de los pulmones.
+Verruga:Lesión cutánea causada por el Virus del Papiloma Humano (VPH).
+Virus:Agente infeccioso submicroscópico que solo se replica dentro de células vivas.
+Viscosidad:Medida de la resistencia de un fluido a fluir.
+Vómito:Expulsión forzada de contenido estomacal.
+Zoster:Enfermedad viral (herpes zóster) que causa una erupción dolorosa.
+Abatimiento:Estado de gran debilidad o fatiga.
+Abdominoplastia:Cirugía plástica del abdomen.
+Ablación:Extirpación de tejido o parte del cuerpo.
+Aborto:Interrupción del embarazo antes de que el feto sea viable.
+Abrasión:Raspadura o daño superficial de la piel.
+Abstinencia:Renuncia voluntaria a una sustancia o actividad.
+Acinar:Relativo a los acinos (unidades glandulares).
+Aclorhidria:Ausencia de ácido clorhídrico en el estómago.
+Acondroplasia:Trastorno genético que resulta en enanismo.
+Acromegalia:Trastorno causado por exceso de hormona del crecimiento en adultos.
+Activación:Proceso de hacer que algo se vuelva funcional o activo.
+Acupuntura:Terapia que implica la inserción de agujas finas en puntos específicos del cuerpo.
+Adrenal:Relativo a las glándulas suprarrenales.
+Afagia:Incapacidad para tragar.
+Agitación:Estado de inquietud motora y emocional.
+Agranulocitosis:Ausencia o reducción severa de granulocitos (tipo de glóbulo blanco).
+Alcaloide:Compuesto orgánico nitrogenado (ej. morfina, cafeína).
+Alcalosis:Aumento del pH de los líquidos corporales.
+Alvéolo:Pequeño saco de aire en los pulmones donde ocurre el intercambio de gases.
+Ambulatorio:Relativo a la atención médica sin ingreso hospitalario.
+Anabolismo:Proceso metabólico de construcción de moléculas grandes.
+Anaerobio:Organismo que vive sin oxígeno.
+Analgesia:Ausencia de dolor.
+Anatomía:Estudio de la estructura de los organismos.
+Anemia aplástica:Insuficiencia de la médula ósea para producir células sanguíneas.
+Anestesia:Pérdida reversible de la sensación.
+Angioma:Tumor benigno compuesto por vasos sanguíneos.
+Anorexia nerviosa:Trastorno alimentario de restricción extrema de la ingesta.
+Antiagregante:Fármaco que reduce la agregación de plaquetas.
+Anticuerpo:Proteína del sistema inmune que identifica y neutraliza patógenos.
+Antidiurético:Fármaco o sustancia que reduce la producción de orina (ej. hormona ADH).
+Antígeno:Sustancia que provoca la formación de anticuerpos.
+Antiséptico:Sustancia para reducir microorganismos en la piel o tejidos.
+Anzuelo:Instrumento quirúrgico en forma de gancho.
+Apendicitis:Inflamación del apéndice.
+Aracnoides:Membrana media que cubre el cerebro y la médula espinal.
+Arteriosclerosis:Endurecimiento de las arterias.
+Articulación:Unión entre dos huesos.
+Asma:Enfermedad crónica de las vías respiratorias (broncoespasmo y obstrucción).
+Aspiración:Inhalación de material (ej. vómito) a los pulmones; o extracción de líquido con aguja.
+Astenia:Debilidad o falta de energía.
+Atetosis:Movimientos involuntarios lentos y sinuosos, especialmente en dedos y manos.
+Atrio:Sinónimo de aurícula (cámara superior del corazón).
+Audiometría:Prueba para medir la capacidad auditiva.
+Bacteriófago:Virus que infecta y se replica dentro de una bacteria.
+Balantidiasis:Infección por el parásito Balantidium coli.
+Barbitúrico:Tipo de depresor del sistema nervioso central.
+Bazo:Órgano linfático que filtra la sangre.
+Biopsia:Extracción de una muestra de tejido para análisis.
+Bronquiolo:Pequeña rama de los bronquios.
+Bursitis:Inflamación de una bursa.
+Cánula:Tubo delgado que se inserta en una cavidad o conducto.
+Carbohidrato:Compuesto orgánico (azúcares, almidones) usado como fuente de energía.
+Cardiogénico:Que se origina en el corazón.
+Cariotipo:Conjunto completo de cromosomas de un individuo.
+Catabolismo:Proceso metabólico de degradación de moléculas grandes.
+Causalgia:Dolor ardiente e intenso en un miembro, a menudo por lesión nerviosa.
+Cauterización:Destrucción de tejido con calor, frío o química.
+Cefálico:Relativo a la cabeza.
+Cigoto:Célula formada por la unión de un óvulo y un espermatozoide.
+Circuncisión:Extirpación quirúrgica del prepucio del pene.
+Claudicación:Dolor al caminar debido a la isquemia muscular.
+Colectomía:Extirpación de una parte del colon.
+Colitis ulcerosa:Enfermedad inflamatoria crónica del intestino grueso.
+Colutorio:Líquido para enjuagar la boca y la garganta.
+Coma:Estado de inconsciencia profunda.
+Concisión:Precisión y brevedad.
+Conducción:Transmisión de un impulso (ej. nervioso o eléctrico).
+Congelación:Daño tisular causado por frío extremo.
+Contusión:Moretón, lesión de tejidos sin rotura de piel.
+Convalecencia:Período de recuperación.
+Coordinación:Armonía en los movimientos musculares.
+Córnea:Capa transparente en la parte frontal del ojo.
+Coronario:Relativo a las arterias que irrigan el corazón.
+Corticoide:Hormona esteroide producida por la corteza suprarrenal (ej. cortisol).
+Costocondritis:Inflamación del cartílago que une las costillas al esternón.
+Crecimiento:Aumento de tamaño y maduración.
+Crepitación:Sonido crujiente o chirriante (ej. en una fractura o pulmón).
+Cretinismo:Hipotiroidismo congénito que causa retraso físico y mental.
+Criptorquidia:Testículo no descendido.
+Curvo:Con forma de arco.
+Dactiloscopia:Estudio de las huellas dactilares.
+Decúbito:Posición del cuerpo acostado.
+Deficiencia:Falta o carencia de una sustancia o función.
+Defibrilador:Dispositivo que aplica un choque eléctrico para corregir una arritmia.
+Degeneración:Deterioro de un tejido o función.
+Demencia:Deterioro progresivo de la función cognitiva.
+Dermis:Capa de la piel debajo de la epidermis.
+Dermatoscopia:Examen de la piel con un dermatoscopio (lente de aumento).
+Deterioro:Empeoramiento de una condición.
+Desequilibrio:Falta de balance (ej. químico, hormonal).
+Desviación:Separación de la línea media o ruta normal.
+Diagnóstico:Identificación de una enfermedad.
+Diástasis:Separación anormal de estructuras.
+Diatésis:Predisposición o susceptibilidad a una enfermedad.
+Diencefalo:Parte del cerebro que incluye el tálamo y el hipotálamo.
+Dieta:Conjunto de alimentos consumidos habitualmente.
+Difteria:Infección bacteriana grave de la garganta y nariz.
+Digestión:Proceso de descomposición de alimentos.
+Dinamómetro:Instrumento para medir la fuerza muscular.
+Diploide:Célula que contiene dos copias de cada cromosoma.
+Diplopía:Visión doble.
+Disartria:Dificultad para articular las palabras.
+Diseminado:Disperso o propagado ampliamente.
+Disfunción:Funcionamiento anormal o incompleto.
+Disfonía:Alteración de la voz (ronquera).
+Disociación:Separación mental de la realidad.
+Distal:Más alejado del centro del cuerpo o del punto de origen.
+Dolor:Sensación subjetiva desagradable.
+Ducto:Conducto.
+Dumping:Síndrome de vaciamiento gástrico rápido.
+Ectasia:Dilatación.
+Ectodermo:Capa embrionaria externa que forma piel y sistema nervioso.
+Efector:Célula u órgano que realiza una acción en respuesta a un estímulo nervioso.
+Efluvio:Caída de cabello.
+Electrólito:Sustancia que produce iones en solución (ej. sodio, potasio).
+Embarazo:Gestación.
+Embrión:Organismo en desarrollo desde la concepción hasta la octava semana.
+Enanismo:Estatura anormalmente baja.
+Encapsulado:Rodeado por una cápsula.
+Endemia:Enfermedad que se mantiene constantemente en una zona.
+Endodermo:Capa embrionaria interna que forma el revestimiento de órganos.
+Endometriosis:Presencia de tejido endometrial fuera del útero.
+Endotelio:Capa de células que reviste los vasos sanguíneos y linfáticos.
+Enema:Introducción de líquido en el recto.
+Entérico:Relativo al intestino.
+Enzima:Proteína que acelera reacciones químicas (catalizador biológico).
+Epi:"Prefijo que significa ""sobre"" o ""encima""."
+Epífisis:Extremo de un hueso largo.
+Equimosis:Extravasación de sangre debajo de la piel (moretón grande).
+Término:Significado
+Ergonomía:Ciencia que adapta el entorno de trabajo a las capacidades del trabajador.
+Erupción:Lesión cutánea (exantema).
+Escama:Pequeña capa de epidermis seca que se desprende de la piel.
+Esclerosante:Agente que provoca endurecimiento de los tejidos.
+Escotoma:Punto ciego o área de pérdida de visión.
+Esfigmomanómetro:Instrumento para medir la presión arterial.
+Esófago:Tubo muscular que conecta la faringe con el estómago.
+Esplénico:Relativo al bazo.
+Esqueleto:Estructura ósea del cuerpo.
+Estereognosia:Capacidad de reconocer objetos por el tacto.
+Estomatitis:Inflamación de la mucosa bucal.
+Estroma:Tejido de soporte de un órgano.
+Etiopatogenia:Estudio de la causa y el mecanismo de desarrollo de una enfermedad.
+Eutanasia:Acto de poner fin a la vida para aliviar el sufrimiento.
+Eutiroideo:Que tiene una función tiroidea normal.
+Exanguinación:Pérdida grave o total de sangre.
+Exoftalmos:Protuberancia anormal de los ojos.
+Expectación:Observación atenta del curso de una enfermedad sin intervenir (conducta expectante).
+Expiración:Expulsión de aire de los pulmones (exhalación).
+Extracorpóreo:Que ocurre o se realiza fuera del cuerpo.
+Fagocito:Célula que envuelve y digiere partículas o patógenos.
+Falciforme:En forma de hoz (ej. anemia falciforme).
+Fallo:Incapacidad de un órgano para funcionar (ej. fallo renal).
+Faringe:Garganta, conducto común a los sistemas digestivo y respiratorio.
+Fasciculación:Contracción muscular pequeña e involuntaria, visible bajo la piel.
+Fecaloma:Masa de heces endurecidas en el recto o colon.
+Fertilización:Fusión del óvulo y el espermatozoide.
+Feto:Organismo en desarrollo desde la novena semana de gestación hasta el nacimiento.
+Fibroadenoma:Tumor benigno de la mama compuesto por tejido fibroso y glandular.
+Fibrina:Proteína clave en la formación del coágulo.
+Fibrinolisis:Proceso de descomposición de la fibrina y disolución de un coágulo.
+Fiebre reumática:Enfermedad inflamatoria que afecta al corazón, articulaciones y piel, tras infección estreptocócica.
+Fisura:Grieta o hendidura lineal.
+Flabelación:Uso de un ventilador para aliviar el calor o disnea.
+Flatulencia:Acumulación de gas en el tracto digestivo.
+Flebografía:Radiografía de las venas después de inyectar contraste.
+Fluido:Líquido o gas.
+Foco:Punto de origen o concentración de un proceso (ej. infeccioso).
+Fotocoagulación:Uso de láser para coagular vasos sanguíneos, especialmente en la retina.
+Funduplicatura:Cirugía para tratar el reflujo gastroesofágico (ej. Nissen).
+Gametos:Células sexuales (óvulo y espermatozoide).
+Gastroscopia:Examen endoscópico del estómago.
+Genética:Estudio de la herencia.
+Glándula parótida:Glándula salival grande, debajo y delante del oído.
+Glucemia:Nivel de glucosa en sangre.
+Glucosa:Azúcar simple, principal fuente de energía.
+Gónada:Órgano sexual.
+Granulación:Tejido conectivo nuevo que se forma en la superficie de una herida en proceso de curación.
+Hemangioma:Tumoración benigna de vasos sanguíneos.
+Hematocrito:Porcentaje de volumen sanguíneo ocupado por glóbulos rojos.
+Hemodiálisis:Filtración de sangre para eliminar desechos cuando los riñones fallan.
+Hemoperitoneo:Presencia de sangre en la cavidad peritoneal (abdomen).
+Hemotórax:Presencia de sangre en la cavidad pleural (tórax).
+Hepático:Relativo al hígado.
+Hepatopatía:Enfermedad del hígado.
+Herida:Lesión de la piel o tejido.
+Hialino:Que tiene apariencia vítrea y transparente.
+Hidrops:Acumulación masiva de líquido en el feto.
+Hiperbarico:Relativo a la presión aumentada (ej. terapia de oxígeno hiperbárico).
+Hipercalcemia:Nivel alto de calcio en sangre.
+Hipercolesterolemia:Nivel alto de colesterol en sangre.
+Hiperplasia:Aumento del número de células.
+Hipertermia:Temperatura corporal anormalmente alta.
+Hipocondríaco:Persona con preocupación excesiva y temor a tener una enfermedad grave.
+Hipogastrio:Región central inferior del abdomen.
+Hipotálamo:Región del cerebro que controla funciones vitales (temperatura, sed, hambre).
+Histerectomía:Extirpación del útero.
+Huesecillo:"Pequeño hueso (ej. del oído medio: martillo, yunque, estribo)."
+Ileo:Obstrucción intestinal.
+Ilusión:Interpretación errónea de un estímulo real.
+Incidencia:Tasa de nuevos casos de una enfermedad en un período de tiempo.
+Incisivo:Diente cortante, frontal.
+Infiltrado:Sustancia que se ha extendido o acumulado en un tejido.
+Inflamatorio:Que causa o es causado por la inflamación.
+Inhibidor:Sustancia que bloquea o reduce la actividad de otra.
+Injerto:Trasplante de piel u otro tejido sin su propio suministro de sangre.
+Inmunosupresión:Inhibición del sistema inmunológico.
+Inmunoterapia:Tratamiento que utiliza el sistema inmunológico.
+Inyección:Introducción de un líquido en el cuerpo con jeringa.
+In vivo:Dentro de un organismo vivo.
+Irrigación:Suministro de sangre a un tejido u órgano.
+Isquémico:Relativo a la isquemia (falta de riego sanguíneo).
+Lágrima:Secreción acuosa de las glándulas lagrimales.
+Lamina:Capa delgada o placa.
+Laringe:Caja de la voz.
+Laxante:Fármaco que facilita la defecación.
+Lesión:Daño o alteración en un tejido u órgano.
+Leucocito:Glóbulo blanco.
+Leucoplasia:Placa blanca que aparece en las mucosas, a menudo precancerosa.
+Linfo:"Prefijo que significa ""linfa"" o ""sistema linfático""."
+Liposucción:Cirugía estética para aspirar grasa.
+Lisis:Destrucción.
+Litotricia:Uso de ondas de choque para desintegrar cálculos (piedras).
+Lumbar:Relativo a la parte baja de la espalda.
+Lupus eritematoso:Enfermedad autoinmune que afecta piel, articulaciones y órganos.
+Macro:"Prefijo que significa ""grande""."
+Malformación:Defecto en la forma o estructura de un órgano.
+Mamografía:Radiografía de la mama.
+Mandíbula:Hueso de la mandíbula inferior.
+Matriz:El útero; o sustancia fundamental de un tejido.
+Maxilar:Hueso de la mandíbula superior.
+Mecanismo:Proceso o sistema por el cual se produce un efecto.
+Medial:Más cercano a la línea media del cuerpo.
+Melanocito:Célula que produce melanina (pigmento).
+Meniscectomía:Extirpación quirúrgica de un menisco (cartílago de la rodilla).
+Metacarpiano:Hueso de la mano.
+Micro:"Prefijo que significa ""pequeño""."
+Microbio:Microorganismo.
+Microscopio:Instrumento para magnificar objetos pequeños.
+Miocarditis:Inflamación del músculo cardíaco.
+Mioclono:Sacudida muscular breve e involuntaria.
+Mitosis:División celular que resulta en dos células hijas idénticas.
+Molécula:Partícula más pequeña de una sustancia química que conserva sus propiedades.
+Mono:"Prefijo que significa ""uno"" o ""único""."
+Monocito:Tipo de glóbulo blanco grande.
+Monoplejía:Parálisis de una sola extremidad.
+Morfina:Opiáceo utilizado como analgésico potente.
+Motoneurona:Neurona que transmite impulsos a los músculos.
+Mucositis:Inflamación de una membrana mucosa.
+Multiforme:Que tiene muchas formas.
+Narcolepsia:Trastorno del sueño caracterizado por somnolencia diurna excesiva.
+Nefrología:Especialidad que estudia los riñones.
+Nervio:Haces de fibras que transmiten impulsos nerviosos.
+Neurolisis:Liberación de un nervio de adherencias.
+Neurosis:Término antiguo para trastornos mentales no psicóticos (ej. ansiedad).
+Neutrófilo:Tipo de glóbulo blanco, el más abundante.
+Nistagmo:Movimiento involuntario y rápido de los ojos.
+Nociceptor:Receptor sensorial que detecta estímulos dolorosos.
+Nomenclatura:Sistema de nombres y términos.
+Nonato:Que aún no ha nacido.
+Obnubilación:Disminución del nivel de conciencia.
+Oftalmoscopia:Examen visual del fondo del ojo.
+Oído interno:Parte del oído involucrada en la audición y el equilibrio.
+Oligoelemento:Nutriente esencial requerido en muy pequeñas cantidades (ej. zinc).
+Omeprazol:Fármaco inhibidor de la bomba de protones (antiácido).
+Onicomicosis:Infección fúngica de la uña.
+Opacificación:Pérdida de transparencia.
+Opiáceo:Sustancia derivada del opio (ej. morfina), analgésico.
+Otorrinolaringología:Especialidad de oído, nariz y garganta.
+Oxitocina:Hormona que induce las contracciones uterinas.
+Paladar:Techo de la boca.
+Páncreatolitiasis:Presencia de cálculos en el páncreas.
+Papanicolaou:Prueba para detectar cáncer de cuello uterino (citología cervical).
+Paracentesis:Punción para extraer líquido.
+Paraganglioma:Tumor neuroendocrino.
+Paranoia:Trastorno mental caracterizado por la desconfianza y la sospecha.
+Paresia:Debilidad muscular leve o parcial.
+Parestesia:Sensación anormal de hormigueo o adormecimiento.
+Patrón:Modelo o conjunto de características.
+Pericardiocentesis:Punción para drenar líquido del saco pericárdico.
+Perinatal:Alrededor del nacimiento.
+Periodontitis:Inflamación y destrucción de los tejidos alrededor del diente.
+Peristalsis:Ondas de contracción intestinal.
+Peritoneo:Membrana que recubre la cavidad abdominal.
+Pesquisa:Detección (screening) de una enfermedad en personas asintomáticas.
+Pituitaria:Sinónimo de glándula hipófisis.
+Placenta previa:Implantación de la placenta cubriendo el cuello uterino.
+Plano:Superficie imaginaria para describir la anatomía.
+Pleura:Membrana que recubre los pulmones y la pared torácica.
+Plexo:Red de nervios o vasos.
+Podocito:Célula en el glomérulo renal.
+Polidactilia:Presencia de dedos extra.
+Polineuropatía:Enfermedad que afecta a muchos nervios periféricos.
+Porta:Relativo a la vena porta (del hígado).
+Post-mortem:Después de la muerte.
+Presbifrenia:Deterioro cognitivo en la vejez.
+Proctología:Especialidad que estudia el recto y el ano.
+Prolapso:Descenso o caída de un órgano desde su posición normal.
+Propiocepción:Sentido de la posición y movimiento del cuerpo.
+Prostatitis:Inflamación de la próstata.
+Proteinuria:Presencia de proteínas en la orina.
+Protozoario:Microorganismo eucariota unicelular (ej. ameba, plasmodium).
+Pseudociesis:Embarazo psicológico (falso embarazo).
+Psicosis:Trastorno mental con pérdida de contacto con la realidad.
+Pulmonar:Relativo a los pulmones.
+Quiste:Saco lleno de líquido.
+Radioisótopo:Isótopo radiactivo usado en diagnóstico (ej. medicina nuclear).
+Radiología:Uso de radiaciones para diagnóstico y tratamiento.
+Ramificación:División en ramas.
+Ránula:Quiste de retención en el piso de la boca.
+Reanimación:Maniobras para restaurar la función cardíaca y respiratoria.
+Recurrente:Que vuelve a ocurrir.
+Reflujo:Retorno de un líquido en sentido contrario.
+Regurgitación:Retorno de alimentos del esófago o estómago sin esfuerzo de vómito.
+Resistencia:Capacidad para oponerse a un agente (ej. microbiana) o la fatiga.
+Retículo:Red o malla.
+Retina:Capa sensorial del ojo que detecta la luz.
+Rinitis:Inflamación nasal.
+Rinoplastia:Cirugía plástica de la nariz.
+Saco:Bolsa o estructura en forma de saco.
+Salud:Estado de completo bienestar físico, mental y social.
+Salud Pública:Ciencia de prevenir enfermedades y promover la salud a nivel comunitario.
+Sarcoma:Cáncer de tejido conectivo.
+Saturación:Grado de disolución máxima (ej. de oxígeno en sangre).
+Sedación:Inducción de un estado de calma o sueño con medicamentos.
+SIDA:Síndrome de Inmunodeficiencia Adquirida.
+Sinovitis:Inflamación de la membrana sinovial de una articulación.
+Sondeo:Introducción de una sonda.
+Subluxación:Dislocación parcial de una articulación.
+Taxonomía:Clasificación de los organismos (incluidos patógenos).
